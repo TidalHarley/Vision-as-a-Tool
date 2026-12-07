@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+configs/private*.json
+*.pem
+*.key
+
+# Benchmark data (hosted on Hugging Face: TidalYang/Vision-as-a-Tool-Benchmark)
+benchmarks/
+
+# Runtime & outputs
+outputs/
+runtime/
+logs/
+*.log
+*.pid
+*.sqlite3
+.vharness_tmp/
+_render_scratch/
+.cache/
+
+# Model weight caches
+_model_cache/
+*.pt
+*.safetensors
+*.ckpt
