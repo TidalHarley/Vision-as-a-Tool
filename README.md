@@ -41,6 +41,11 @@ Across **Image-to-HTML**, **Image-to-SVG**, and **Image-to-3D** (100 test cases 
 
 ## Results
 
+ **Experimental Setup**
+ - **`Baseline` (`w/o VHarness`)**: Coding agent running directly inside the standard **Claude Code agent harness** (*Thinking-with-Images* via intrinsic vision and standard Python/Bash tools).
+ - **`+ VHarness` (`w/ VHarness`)**: The **exact same Claude Code harness** equipped with our five atomic visual MCP tools (`transcribe`, `grep`, `inspect`, `align`, `diff`), powered by `Gemini-3.8-Flash`.
+ - More ablations and experiments (including the `Freestyle` MLLM API ablation and `GPT-6-astra` scaling study) can be found in the [paper](https://arxiv.org/abs/2611.17797).
+
 ### Quantitative Comparison (100 Cases per Task)
 
 <p align="center">
